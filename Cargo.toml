@@ -1,0 +1,9 @@
+[package]
+name = "mssql_tds_for_sqlserver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mssql-tds = "0.5.0"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+async-trait = "0.1.95"
